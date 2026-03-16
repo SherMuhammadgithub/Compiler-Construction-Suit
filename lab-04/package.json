@@ -1,0 +1,14 @@
+{
+  "name": "lab-04",
+  "version": "1.0.0",
+  "description": "Lexical Analysis Implementation",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "ts-node src/main.ts"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.1",
+    "@types/node": "^20.0.0"
+  }
+}

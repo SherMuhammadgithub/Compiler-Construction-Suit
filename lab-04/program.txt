@@ -1,0 +1,17 @@
+{ Sample program }
+program main;
+var
+    x: integer;
+    pi: real;
+    msg: string;
+begin
+    x := 10;
+    pi := 3.14159;
+    if (x > 5) then
+    begin
+        x := x + 1;
+    end;
+    { Multi-line
+       comment }
+    msg := 'Hello, World!';
+end.

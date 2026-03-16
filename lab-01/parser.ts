@@ -71,7 +71,7 @@ export class Parser {
       return new VariableNode(name as string);
     } else if (this.currentToken.type === TokenType.LEFT_PAREN) {
       this.advance();
-      const expression = this.parseExpression(); // recursion
+      const expression = this.parseExpression();
       this.expect(TokenType.RIGHT_PAREN);
       return expression;
     }
