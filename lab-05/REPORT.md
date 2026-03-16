@@ -1,4 +1,4 @@
-# Lab 04: Lexical Analysis Implementation Report
+# Lab 05: Lexical Analysis Implementation Report
 
 ## 1. Implementation Approaches Comparison
 
@@ -68,7 +68,7 @@ All three approaches were successfully implemented for a subset of Pascal. The s
 ### Installation
 1.  Navigate to the project directory:
     ```bash
-    cd "lab-04"
+    cd "lab-05"
     ```
 2.  Install dependencies:
     ```bash
