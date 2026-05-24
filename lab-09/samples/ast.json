@@ -1,0 +1,146 @@
+{
+  "kind": "Program",
+  "name": "demo",
+  "params": [
+    "input",
+    "output"
+  ],
+  "declarations": [
+    {
+      "kind": "VarDecl",
+      "ids": [
+        "x",
+        "y"
+      ],
+      "type": {
+        "kind": "StandardType",
+        "name": "integer"
+      }
+    },
+    {
+      "kind": "VarDecl",
+      "ids": [
+        "r"
+      ],
+      "type": {
+        "kind": "StandardType",
+        "name": "real"
+      }
+    }
+  ],
+  "subprograms": [],
+  "body": {
+    "kind": "Compound",
+    "statements": [
+      {
+        "kind": "Assign",
+        "target": {
+          "kind": "Var",
+          "name": "x"
+        },
+        "value": {
+          "kind": "Number",
+          "value": "5"
+        }
+      },
+      {
+        "kind": "Assign",
+        "target": {
+          "kind": "Var",
+          "name": "y"
+        },
+        "value": {
+          "kind": "Binary",
+          "op": "+",
+          "left": {
+            "kind": "VarRef",
+            "name": "x"
+          },
+          "right": {
+            "kind": "Binary",
+            "op": "*",
+            "left": {
+              "kind": "Number",
+              "value": "10"
+            },
+            "right": {
+              "kind": "Number",
+              "value": "2"
+            }
+          }
+        }
+      },
+      {
+        "kind": "If",
+        "cond": {
+          "kind": "Binary",
+          "op": "<",
+          "left": {
+            "kind": "VarRef",
+            "name": "x"
+          },
+          "right": {
+            "kind": "VarRef",
+            "name": "y"
+          }
+        },
+        "thenBranch": {
+          "kind": "Assign",
+          "target": {
+            "kind": "Var",
+            "name": "r"
+          },
+          "value": {
+            "kind": "VarRef",
+            "name": "y"
+          }
+        },
+        "elseBranch": {
+          "kind": "Assign",
+          "target": {
+            "kind": "Var",
+            "name": "r"
+          },
+          "value": {
+            "kind": "VarRef",
+            "name": "x"
+          }
+        }
+      },
+      {
+        "kind": "While",
+        "cond": {
+          "kind": "Binary",
+          "op": "<",
+          "left": {
+            "kind": "VarRef",
+            "name": "x"
+          },
+          "right": {
+            "kind": "VarRef",
+            "name": "y"
+          }
+        },
+        "body": {
+          "kind": "Assign",
+          "target": {
+            "kind": "Var",
+            "name": "x"
+          },
+          "value": {
+            "kind": "Binary",
+            "op": "+",
+            "left": {
+              "kind": "VarRef",
+              "name": "x"
+            },
+            "right": {
+              "kind": "Number",
+              "value": "1"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
